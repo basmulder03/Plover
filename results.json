@@ -1428,6 +1428,65 @@
    "regressions": [
     "agent.sidecars.register is 128.034 ms, the median of the last runs is 57.561"
    ]
+  },
+  {
+   "sha": "2d8d427269979cc0b1a19652e252fc10c0b35213",
+   "date": "2026-12-28 11:24",
+   "values": {
+    "controller.apply.5000x50": {
+     "value": 5.2558,
+     "unit": "ms"
+    },
+    "controller.alerts.first": {
+     "value": 69.4765,
+     "unit": "ms"
+    },
+    "controller.alerts.later": {
+     "value": 159.3235,
+     "unit": "ms"
+    },
+    "controller.fanout.first": {
+     "value": 606.4432,
+     "unit": "ms"
+    },
+    "controller.fanout.change": {
+     "value": 386.7503,
+     "unit": "ms"
+    },
+    "controller.memory.5000x50": {
+     "value": 89.48675537109375,
+     "unit": "MB"
+    },
+    "protocol.snapshot.1000x50": {
+     "value": 4573.115234375,
+     "unit": "KB"
+    },
+    "controller.recovery": {
+     "value": 1197.5361,
+     "unit": "ms"
+    },
+    "agent.sidecars.register": {
+     "value": 87.6391,
+     "unit": "ms"
+    },
+    "agent.sidecars.change": {
+     "value": 96.3576,
+     "unit": "ms"
+    },
+    "client.library.memory": {
+     "value": 0.6501388549804688,
+     "unit": "MB"
+    },
+    "client.count.time": {
+     "value": 0.086588,
+     "unit": "us"
+    },
+    "client.count.allocated": {
+     "value": 0.0,
+     "unit": "B"
+    }
+   },
+   "regressions": []
   }
  ]
 }
