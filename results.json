@@ -1607,6 +1607,65 @@
     }
    },
    "regressions": []
+  },
+  {
+   "sha": "2d8d427269979cc0b1a19652e252fc10c0b35213",
+   "date": "2026-12-31 10:49",
+   "values": {
+    "controller.apply.5000x50": {
+     "value": 7.5271,
+     "unit": "ms"
+    },
+    "controller.alerts.first": {
+     "value": 54.4037,
+     "unit": "ms"
+    },
+    "controller.alerts.later": {
+     "value": 198.8518,
+     "unit": "ms"
+    },
+    "controller.fanout.first": {
+     "value": 502.8969,
+     "unit": "ms"
+    },
+    "controller.fanout.change": {
+     "value": 248.7124,
+     "unit": "ms"
+    },
+    "controller.memory.5000x50": {
+     "value": 89.48590850830078,
+     "unit": "MB"
+    },
+    "protocol.snapshot.1000x50": {
+     "value": 4573.115234375,
+     "unit": "KB"
+    },
+    "controller.recovery": {
+     "value": 1435.2183,
+     "unit": "ms"
+    },
+    "agent.sidecars.register": {
+     "value": 104.9946,
+     "unit": "ms"
+    },
+    "agent.sidecars.change": {
+     "value": 78.9044,
+     "unit": "ms"
+    },
+    "client.library.memory": {
+     "value": 0.6506500244140625,
+     "unit": "MB"
+    },
+    "client.count.time": {
+     "value": 0.0852985,
+     "unit": "us"
+    },
+    "client.count.allocated": {
+     "value": 0.0,
+     "unit": "B"
+    }
+   },
+   "regressions": []
   }
  ]
 }
